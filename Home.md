@@ -123,7 +123,7 @@
 	"msg":"ok",
 	"data": 
 	[
-	    {"id":123,"coverUrl":"http://","content":"内容","flag","标识是活动专题，还是文章"},
+	    {"id":123,"coverUrl":"http://","content":"内容","flag","标识是活动专题，还是文章","createTime":123123124},
 	]
 }
 ```
@@ -167,7 +167,7 @@
 	"msg":"ok",
 	"data": 
 	[
-	    {"id":id,"pictureUrls":[],"content":"内容","isLoved":true, "lovedCount":123},
+	    {"id":id,"pictureUrls":[],"content":"内容","isLoved":true, "lovedCount":123, "auther":"小美"},
 	]
 }
 ```
