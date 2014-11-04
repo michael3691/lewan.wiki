@@ -6,8 +6,8 @@
 
 | name | type | desc |
 | ------------ | ------------- | ------------ |
-| lat | int | 纬度 |
-| lon | int | 经度 |
+| lat | double | 纬度 |
+| lon | double | 经度 |
 
 * 返回：
 
