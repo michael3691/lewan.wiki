@@ -1,36 +1,15 @@
 # 乐玩接口：
-## 首页活动列表接口：
+## 首页活动列表分页接口：
 * 说明：获取主页所需信息。
-* 地址：
+* 地址：http://appapi.tigerhz.com/api/exercises/list?
 * 入参：
 
 | name | type | desc |
 | ------------ | ------------- | ------------ |
 | lat | double | 纬度 |
 | lon | double | 经度 |
-
-* 返回：
-
-```
-{
-	"code":200,	// 成功
-	"msg":"ok",
-	"data": 
-	[
-	    {"id":123,"title":"活动描述","slogan":"活动口号","converUrl":"http://","startTime":12314322313,
-              "endTime":3231534543,"poiName":"黄龙","storeCount":10, "isStored":"true"},
-	]
-}
-```
-
-* 说明：获取主页活动分页接口。
-* 地址：
-* 入参：
-
-| name | type | desc |
-| ------------ | ------------- | ------------ |
-| startId | long | 上一页最后一个活动的id |
-| count | int | 每页请求的数量 |
+| startId | long | 上一页最后一个活动的id （可选）|
+| count | int | 每页请求的数量（默认20） |
 * 返回：
 
 ```
@@ -91,7 +70,7 @@
 
 ## 活动详情接口：
 * 说明：活动详情接口。
-* 地址：
+* 地址：http://appapi.tigerhz.com/api/exercises/detail?
 * 入参：
 
 | name | type | desc |
@@ -246,7 +225,7 @@
 
 ## 小问小答列表接口：
 * 说明：展示小问小答。
-* 地址：
+* 地址：http://appapi.tigerhz.com/api/Exercises/QAList?
 * 入参： 
 
 | name   | type   | desc       |
@@ -268,8 +247,12 @@
 
 ## 获取热门词汇：
 * 说明：进入搜索主页，展现的热门词汇。
-* 地址：
+* 地址：http://appapi.tigerhz.com/api/Exercises/Hotwords?
 * 入参：
+
+| name   | type   | desc       |
+| -------| -------| ---------- |
+| count |  int | 热门词汇数量 | 
 
 * 返回：
 
@@ -286,7 +269,7 @@
 
 ## 搜索接口：
 * 说明：根据关键字搜索。
-* 地址：
+* 地址：http://appapi.tigerhz.com/api/Search/Search?
 * 入参：
 
 | name             | type               | desc                     |
