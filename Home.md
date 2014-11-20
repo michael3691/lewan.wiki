@@ -41,7 +41,7 @@
 	"data": 
 	[
 	    {"id":123,"slogan":"活动口号","thumbnail":"http://","startTime":12314322313,
-              "endTime":3231534543,"poiName":"黄龙","storeCount":10},
+              "endTime":3231534543,"poiName":"黄龙","cost":10},
 	]
 }
 ```
