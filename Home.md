@@ -26,11 +26,12 @@
 
 ## 收藏接口：
 * 说明：收藏列表接口。
-* 地址：
+* 地址：http://appapi.tigerhz.com/api/Collections/list?
 * 入参：
 
 | name | type | desc |
 | ------------ | ------------- | ------------ |
+| token | string | 用户唯一标识 |
 
 * 返回：
 
@@ -47,13 +48,14 @@
 ```
 
 * 说明：点击收藏接口。
-* 地址：
+* 地址：http://appapi.tigerhz.com/api/Collections/flag?
 * 入参：
 
 | name | type | desc |
 | ------------ | ------------- | ------------ |
 | id | long | 活动id |
 | flag | boolean | true:收藏  false:取消收藏 |
+| token | string | 用户唯一标识 |
 
 * 返回：
 
