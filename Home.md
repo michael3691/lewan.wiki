@@ -24,7 +24,7 @@
 }
 ```
 
-## 收藏接口：
+## 收藏列表接口：
 * 说明：收藏列表接口。
 * 地址：http://appapi.tigerhz.com/api/Collections/list?
 * 入参：
@@ -47,6 +47,7 @@
 }
 ```
 
+## 点击收藏接口：
 * 说明：点击收藏接口。
 * 地址：http://appapi.tigerhz.com/api/Collections/flag?
 * 入参：
@@ -64,9 +65,10 @@
 	"code":200,	// 成功
 	"msg":"ok"
 	"data": 
-	[
-	    {},
-	]
+	{
+              "id":123,"slogan":"活动口号","thumbnail":"http://","startTime":12314322313,
+              "endTime":3231534543,"poiName":"黄龙","cost":10, "storeTime":123124124234
+        }
 }
 ```
 
