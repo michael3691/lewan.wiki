@@ -116,12 +116,13 @@
 ```
 ## 评论接口
 * 说明：用户点击4个评论的其中一个。
-* 地址：
+* 地址：http://appapi.tigerhz.com/api/exercises/Comment？
 * 入参：
 
 | name | type | desc |
 | ------------ | ------------- | ------------ |
 | id | long | 活动id |
+| token | string | 用户唯一标识 |
 | commentId | long | 评论的id，代表点击了4个评论里的其中一个 |
 
 * 返回：
@@ -206,12 +207,13 @@
 
 ## 我要纠错接口：
 * 说明：获取当前活动坐标，弹出文本框，输入纠错内容。
-* 地址：
+* 地址：http://appapi.tigerhz.com/api/exercises/Error?
 * 入参：* 
 
 | name | type | desc |
 | ------------ | ------------- | ------------- |
 | id | long | 活动id |
+| token | string | 用户唯一标识 |
 | content | string | 错误信息 |
 
 * 返回：
