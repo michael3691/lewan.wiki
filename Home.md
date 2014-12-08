@@ -89,7 +89,7 @@
 	"data": 
 	[
 	    {"id":123,"title":"活动描述","slogan":"活动口号","content":"内容","coverUrl":"http://","startTime":12314322313,
-              "endTime":3231534543,"latitude":32.123124,"longtude":120.234522,"poiName":"黄          龙","storeCount":10,"isStored":true,"pictureUrls":[],"buyCount":23,"cost":"活动最低费用","costUnit":"元/人","costDepict":"","commentCount":123,"phone":18612312412,"tips":"","qa":"小问与小答的第一个问题","like":[],"comment1":3,"comment2":123,"comment3":33,"comment4":12,"isCommented":true},
+              "endTime":3231534543,"latitude":32.123124,"longtude":120.234522,"poiName":"黄          龙","storeCount":10,"isStored":true,"pictureUrls":[],"buyCount":23,"cost":"活动最低费用","costUnit":"元/人","costDepict":"","commentCount":123,"phone":18612312412,"tips":"","qa":"小问与小答的第一个问题","like":[],"comment1":3,"comment2":123,"comment3":33,"comment4":12,"commentId":11},
 	]
 }
 ```
